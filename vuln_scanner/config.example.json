@@ -1,0 +1,15 @@
+{
+  "consultant": {
+    "name": "Your Name",
+    "email": "you@yourdomain.com",
+    "phone": "+1 (555) 000-0000",
+    "website": "https://yourdomain.com"
+  },
+  "smtp": {
+    "host": "smtp.gmail.com",
+    "port": 465,
+    "username": "you@gmail.com",
+    "password": "your-app-password",
+    "from_email": "you@gmail.com"
+  }
+}
